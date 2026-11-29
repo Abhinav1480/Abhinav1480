@@ -252,7 +252,6 @@ spend most of my time. I'm currently exploring the seams between
 2. ⬆️ Pushed 1 commit to [`Abhinav1480/3D-stadium-booking`](https://github.com/Abhinav1480/3D-stadium-booking) on `main`
 3. 📦 Created branch `main` in [`Abhinav1480/3D-stadium-booking`](https://github.com/Abhinav1480/3D-stadium-booking)
 4. ⬆️ Pushed 1 commit to [`Abhinav1480/Abhinav1480`](https://github.com/Abhinav1480/Abhinav1480) on `main`
-5. 📦 Created branch `main` in [`Abhinav1480/3D-portfolio`](https://github.com/Abhinav1480/3D-portfolio)
 <!--END_SECTION:activity-->
 
 </div>
