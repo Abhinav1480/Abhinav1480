@@ -123,15 +123,15 @@ spend most of my time. I'm currently exploring the seams between
 
 <br /><br /><br />
 
-<!-- // TODO: add repo link — Gym Beast has no public repo yet; fill it in below when it exists -->
-<a href="#" target="_blank" rel="noopener">
-  <img src="https://raw.githubusercontent.com/Abhinav1480/Abhinav1480/main/assets/card-gymbeast.svg" width="780" alt="Project 02 — Gym Beast: fitness project, repo link coming soon" />
+<!-- Gym Beast source repository -->
+<a href="https://github.com/Abhinav1480/gym-beast" target="_blank" rel="noopener">
+  <img src="https://raw.githubusercontent.com/Abhinav1480/Abhinav1480/main/assets/card-gymbeast.svg" width="780" alt="Project 02 — Gym Beast: browser fitness-interface prototype" />
 </a>
 
 <br />
 
 <sub>
-  <b style="color:#9298AA">○ Repo link coming soon</b>
+  <a href="https://github.com/Abhinav1480/gym-beast" target="_blank" rel="noopener">Source</a>
 </sub>
 
 <br /><br /><br />
@@ -244,7 +244,7 @@ spend most of my time. I'm currently exploring the seams between
 
 <div align="center">
 
-<!-- jamesgeorge007/github-activity-readme fills this block automatically.
+<!-- scripts/update_activity.py fills this block automatically.
      Do not delete the START/END markers or the workflow has nowhere to write. -->
 
 <!--START_SECTION:activity-->
