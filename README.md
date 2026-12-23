@@ -254,7 +254,6 @@ spend most of my time. I'm currently exploring the seams between
 4. ⬆️ Pushed 1 commit to [`Abhinav1480/portfolio`](https://github.com/Abhinav1480/portfolio) on `main`
 5. ⬆️ Pushed 1 commit to [`Abhinav1480/flintco`](https://github.com/Abhinav1480/flintco) on `main`
 6. ⬆️ Pushed 1 commit to [`Abhinav1480/ExamOS`](https://github.com/Abhinav1480/ExamOS) on `main`
-7. ⬆️ Pushed 1 commit to [`Abhinav1480/3D-portfolio`](https://github.com/Abhinav1480/3D-portfolio) on `main`
 <!--END_SECTION:activity-->
 
 </div>
