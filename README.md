@@ -248,14 +248,16 @@ spend most of my time. I'm currently exploring the seams between
      Do not delete the START/END markers or the workflow has nowhere to write. -->
 
 <!--START_SECTION:activity-->
-1. 🚀 Released [GYMFLOW 3D 1.1.0](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.1.0) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
-2. 🚀 Released [GYMFLOW 3D verified preview](https://github.com/Abhinav1480/gymflow-3d/releases/tag/preview-1.1.0-2) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
-3. ⬆️ Pushed 1 commit to [`vedant7007/poolup`](https://github.com/vedant7007/poolup) on `main`
+1. 🚀 Released [GYMFLOW 3D 1.2.1](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.2.1) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
+2. 🚀 Released [GYMFLOW 3D 1.2.0 · Daily coach](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.2.0) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
+3. ⬆️ Pushed 1 commit to [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d) on `preview`
 4. ⬆️ Pushed 1 commit to [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d) on `main`
-5. 📦 Created branch `main` in [`Abhinav1480/decodelabs_tasks`](https://github.com/Abhinav1480/decodelabs_tasks)
-6. ⬆️ Pushed 1 commit to [`Abhinav1480/portfolio`](https://github.com/Abhinav1480/portfolio) on `main`
-7. ⬆️ Pushed 1 commit to [`Abhinav1480/flintco`](https://github.com/Abhinav1480/flintco) on `main`
-8. ⬆️ Pushed 1 commit to [`Abhinav1480/ExamOS`](https://github.com/Abhinav1480/ExamOS) on `main`
+5. 🚀 Released [GYMFLOW 3D 1.1.0](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.1.0) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
+6. 🚀 Released [GYMFLOW 3D verified preview](https://github.com/Abhinav1480/gymflow-3d/releases/tag/preview-1.1.0-2) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
+7. ⬆️ Pushed 1 commit to [`vedant7007/poolup`](https://github.com/vedant7007/poolup) on `main`
+8. 📦 Created branch `main` in [`Abhinav1480/decodelabs_tasks`](https://github.com/Abhinav1480/decodelabs_tasks)
+9. ⬆️ Pushed 1 commit to [`Abhinav1480/portfolio`](https://github.com/Abhinav1480/portfolio) on `main`
+10. ⬆️ Pushed 1 commit to [`Abhinav1480/flintco`](https://github.com/Abhinav1480/flintco) on `main`
 <!--END_SECTION:activity-->
 
 </div>
