@@ -248,10 +248,10 @@ spend most of my time. I'm currently exploring the seams between
      Do not delete the START/END markers or the workflow has nowhere to write. -->
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed 1 commit to [`Abhinav1480/poolup`](https://github.com/Abhinav1480/poolup) on `main`
-2. 🚀 Released [Forge v1.2.2](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.2.2) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
-3. 📦 Created branch `main` in [`Abhinav1480/poolup`](https://github.com/Abhinav1480/poolup)
-4. ⬆️ Pushed 1 commit to [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d) on `main`
+1. ⬆️ Pushed 1 commit to [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d) on `main`
+2. ⬆️ Pushed 1 commit to [`Abhinav1480/poolup`](https://github.com/Abhinav1480/poolup) on `main`
+3. 🚀 Released [Forge v1.2.2](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.2.2) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
+4. 📦 Created branch `main` in [`Abhinav1480/poolup`](https://github.com/Abhinav1480/poolup)
 5. 🚀 Released [GYMFLOW 3D 1.2.1](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.2.1) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
 6. 🚀 Released [GYMFLOW 3D 1.2.0 · Daily coach](https://github.com/Abhinav1480/gymflow-3d/releases/tag/v1.2.0) in [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d)
 7. ⬆️ Pushed 1 commit to [`Abhinav1480/gymflow-3d`](https://github.com/Abhinav1480/gymflow-3d) on `preview`
